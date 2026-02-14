@@ -1,0 +1,106 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "archetype": "The Performance Pro (Tactical/Emergency)",
+    "vibe": "Cyberpunk Utility, High-Contrast, Mission-Critical, HUD-inspired",
+    "principles": [
+      "Information Density with Clarity: Every pixel must serve a purpose.",
+      "Tactical Contrast: Black vs. Signal Colors (Orange/Red/Neon Green).",
+      "Motion is Meaning: Blink for danger, smooth slide for updates.",
+      "No Softness: Sharp edges, technical fonts, raw data visualization."
+    ]
+  },
+  "typography": {
+    "primary_font": "Inter",
+    "heading_font": "Barlow Condensed",
+    "mono_font": "JetBrains Mono",
+    "import_instructions": "Add this to index.css: @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap');",
+    "usage": {
+      "h1": "font-heading font-bold text-4xl tracking-tight uppercase",
+      "h2": "font-heading font-semibold text-2xl tracking-tight uppercase",
+      "body": "font-sans text-base leading-relaxed text-slate-300",
+      "data": "font-mono text-sm tracking-wide text-emerald-400",
+      "label": "font-mono text-xs uppercase tracking-widest text-slate-500"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "bg-zinc-950",
+      "surface": "bg-zinc-900",
+      "surface_highlight": "bg-zinc-800",
+      "border": "border-zinc-800",
+      "primary": "bg-orange-500 hover:bg-orange-600 text-white",
+      "danger": "bg-red-600 hover:bg-red-700 text-white animate-pulse-slow",
+      "success": "text-emerald-400",
+      "warning": "text-amber-400",
+      "text_primary": "text-zinc-50",
+      "text_secondary": "text-zinc-400",
+      "text_muted": "text-zinc-600"
+    },
+    "special_effects": {
+      "glow_orange": "shadow-[0_0_15px_rgba(249,115,22,0.3)]",
+      "glow_red": "shadow-[0_0_20px_rgba(220,38,38,0.5)]",
+      "scanline": "bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.25)_50%),linear-gradient(90deg,rgba(255,0,0,0.06),rgba(0,255,0,0.02),rgba(0,0,255,0.06))]"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid (Tactical Mode)",
+    "container_padding": "p-4 md:p-6 lg:p-8",
+    "gap": "gap-4",
+    "radius": "rounded-sm",
+    "structure": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-4",
+      "hero_map": "col-span-full md:col-span-8 lg:col-span-9 h-[60vh] md:h-[80vh] relative border border-zinc-800 overflow-hidden rounded-sm",
+      "sidebar_stats": "col-span-full md:col-span-4 lg:col-span-3 flex flex-col gap-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-orange-600 hover:bg-orange-500 text-white font-heading font-bold uppercase tracking-wider px-6 py-3 rounded-sm transition-all active:scale-95",
+      "danger": "bg-red-600 hover:bg-red-500 text-white font-heading font-bold uppercase tracking-wider px-6 py-3 rounded-sm shadow-[0_0_10px_rgba(220,38,38,0.4)] animate-pulse",
+      "ghost": "bg-transparent border border-zinc-700 hover:border-zinc-500 text-zinc-300 font-mono text-xs uppercase px-4 py-2 rounded-sm"
+    },
+    "cards": {
+      "base": "bg-zinc-900/80 backdrop-blur-md border border-zinc-800 p-6 rounded-sm relative overflow-hidden",
+      "highlight": "bg-zinc-900 border border-orange-500/30 shadow-[0_0_15px_rgba(249,115,22,0.1)] p-6 rounded-sm"
+    },
+    "inputs": {
+      "base": "bg-zinc-950 border border-zinc-800 focus:border-orange-500 text-white font-mono text-sm p-3 rounded-sm outline-none transition-colors placeholder:text-zinc-700"
+    },
+    "badges": {
+      "status_ok": "bg-emerald-950/50 border border-emerald-900 text-emerald-400 font-mono text-xs px-2 py-1 rounded-sm uppercase",
+      "status_warn": "bg-amber-950/50 border border-amber-900 text-amber-400 font-mono text-xs px-2 py-1 rounded-sm uppercase",
+      "status_crit": "bg-red-950/50 border border-red-900 text-red-500 font-heading font-bold px-3 py-1 rounded-sm uppercase animate-pulse"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10",
+    "tactical_border": "border border-zinc-800 relative after:content-[''] after:absolute after:top-0 after:left-0 after:w-2 after:h-2 after:border-t-2 after:border-l-2 after:border-orange-500",
+    "map_style": "Dark Mode Custom (Leaflet/Mapbox). Use dark tiles with high contrast roads."
+  },
+  "assets": {
+    "icons": "lucide-react",
+    "images": {
+      "rider_profile": "https://images.unsplash.com/photo-1762513792717-9e8b574a9c08?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHxkZWxpdmVyeSUyMHJpZGVyJTIwc2Nvb3RlciUyMG5pZ2h0fGVufDB8fHx8MTc3MTAzNDI0M3ww&ixlib=rb-4.1.0&q=85",
+      "hazard_marker": "https://images.unsplash.com/photo-1763569026025-17f15c1012a7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxyb2FkJTIwaGF6YXJkJTIwY29uc3RydWN0aW9uJTIwd2FybmluZ3xlbnwwfHx8fDE3NzEwMzQyNDd8MA&ixlib=rb-4.1.0&q=85",
+      "map_placeholder": "https://images.unsplash.com/photo-1758956934245-8daff43eb1e4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxkZWxpdmVyeSUyMHJpZGVyJTIwc2Nvb3RlciUyMG5pZ2h0fGVufDB8fHx8MTc3MTAzNDI0M3ww&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts import to /app/frontend/src/index.css immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js to include 'font-heading': ['Barlow Condensed', 'sans-serif'] and 'font-mono': ['JetBrains Mono', 'monospace'].",
+    "3. DARK MODE DEFAULT: Ensure the app forces dark mode or defaults to it. The 'Tactical' look requires a dark background.",
+    "4. MAP INTEGRATION: Use 'react-leaflet' or 'leaflet'. Style the map tiles to be dark (e.g., CartoDB Dark Matter).",
+    "5. COMPONENT OVERRIDES: When using Shadcn components, strip the default 'rounded-md' and replace with 'rounded-sm' or 'rounded-none' for that sharp, industrial feel.",
+    "6. ANIMATION: Use 'framer-motion' for the 'SOS' pulse and incoming alert slides.",
+    "7. DATA-TESTID: Add data-testid to all interactive elements (buttons, inputs, map markers)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use gradients for backgrounds, use solid dark colors (zinc-950).",
+    "Use 'sonner' for toasts.",
+    "Avoid 'Inter' for headings; use 'Barlow Condensed'.",
+    "Make buttons uppercase and bold.",
+    "Ensure high contrast for all text (WCAG AA).",
+    "Use 'lucide-react' for icons."
+  ]
+}
